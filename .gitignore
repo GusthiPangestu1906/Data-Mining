@@ -19,3 +19,7 @@ Thumbs.db
 
 # Documents & Exports
 *.pdf
+
+# NLTK & Token Cache
+nltk_data/
+.tokens_cache.json
