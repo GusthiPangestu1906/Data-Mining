@@ -34,7 +34,7 @@ def get_dataset_dir():
         os.path.join(script_dir, "data"),
         os.path.join(script_dir, "News Dataset"),
         script_dir,
-        os.path.join(os.getcwd(), "Tugas 13", "data"),
+        os.path.join(os.getcwd(), "Tugas_13_Text_Mining_Information_Retrieval", "data"),
         os.path.join(os.getcwd(), "data"),
         os.getcwd(),
     ]

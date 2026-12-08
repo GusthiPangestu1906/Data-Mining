@@ -1,4 +1,8 @@
 import os
+import warnings
+
+warnings.filterwarnings("ignore")
+
 import pandas as pd
 
 def get_csv_path(filename="transaction.csv"):
@@ -7,7 +11,7 @@ def get_csv_path(filename="transaction.csv"):
         os.path.join(script_dir, "..", "data", filename),
         os.path.join(script_dir, "data", filename),
         os.path.join(script_dir, filename),
-        os.path.join(os.getcwd(), "Tugas 11", "data", filename),
+        os.path.join(os.getcwd(), "Tugas_12_Predictive_Mining_Linear_Regression", "data", filename),
         os.path.join(os.getcwd(), "data", filename),
         os.path.join(os.getcwd(), filename),
     ]
@@ -18,4 +22,3 @@ def get_csv_path(filename="transaction.csv"):
 
 def load_dataset():
     return pd.read_csv(get_csv_path("transaction.csv"))
-

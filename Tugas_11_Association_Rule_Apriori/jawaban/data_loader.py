@@ -1,10 +1,5 @@
 import os
-import warnings
-
-warnings.filterwarnings("ignore")
-
 import pandas as pd
-
 
 def get_csv_path(filename="transaction.csv"):
     script_dir = os.path.dirname(os.path.abspath(__file__))
@@ -12,7 +7,7 @@ def get_csv_path(filename="transaction.csv"):
         os.path.join(script_dir, "..", "data", filename),
         os.path.join(script_dir, "data", filename),
         os.path.join(script_dir, filename),
-        os.path.join(os.getcwd(), "UAS", "data", filename),
+        os.path.join(os.getcwd(), "Tugas_11_Association_Rule_Apriori", "data", filename),
         os.path.join(os.getcwd(), "data", filename),
         os.path.join(os.getcwd(), filename),
     ]
@@ -21,6 +16,6 @@ def get_csv_path(filename="transaction.csv"):
             return os.path.abspath(p)
     raise FileNotFoundError(f"File {filename} tidak ditemukan.")
 
-
 def load_dataset():
     return pd.read_csv(get_csv_path("transaction.csv"))
+

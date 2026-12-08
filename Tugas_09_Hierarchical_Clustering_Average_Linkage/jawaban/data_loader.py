@@ -7,7 +7,7 @@ def get_csv_path(filename="transaction.csv"):
         os.path.join(script_dir, "..", "data", filename),
         os.path.join(script_dir, "data", filename),
         os.path.join(script_dir, filename),
-        os.path.join(os.getcwd(), "Tugas 9", "data", filename),
+        os.path.join(os.getcwd(), "Tugas_09_Hierarchical_Clustering_Average_Linkage", "data", filename),
         os.path.join(os.getcwd(), "Tugas 7", "data", filename),
         os.path.join(os.getcwd(), "data", filename),
         os.path.join(os.getcwd(), filename),

@@ -12,7 +12,7 @@ def get_csv_path(filename="transaction.csv"):
         os.path.join(script_dir, "..", "data", filename),
         os.path.join(script_dir, "data", filename),
         os.path.join(script_dir, filename),
-        os.path.join(os.getcwd(), "Tugas 10", "data", filename),
+        os.path.join(os.getcwd(), "Tugas_10_Clustering_KMeans", "data", filename),
         os.path.join(os.getcwd(), "data", filename),
         os.path.join(os.getcwd(), filename),
     ]
